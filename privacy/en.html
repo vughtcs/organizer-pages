@@ -21,7 +21,7 @@
   <p>The app downloads a classification rules file from GitHub Pages (download only; your app list and usage data are not sent). GitHub can see your IP address. We do not receive that information.</p>
 
   <h2>Crash reports</h2>
-  <p>To help us fix bugs, we plan to send crash reports through Firebase Crashlytics (on by default; you can turn this off in Settings). A report may include a device or install identifier and diagnostic data. It does not include your app list, usage data, or app names.</p>
+  <p>To help us fix bugs, we send crash reports through Firebase Crashlytics (on by default for a first install; you can turn this off in Settings). Reports are not uploaded automatically: each time the app starts, unsent reports are sent if the switch is on, and deleted if it is off. Turning the switch off stops further sending and immediately deletes any unsent reports; turning it back on starts sending from the next launch. A report may include a device or install identifier and diagnostic data. It does not include your app list, usage data, or app names, and we do not send custom keys, logs, or non-fatal events. This app does not use Google Analytics.</p>
 
   <h2>Backup</h2>
   <p>If you use Android backup, only settings are backed up (for example grid size, label background, the crash-report switch, and “days used”). Package names are not included. Your layout, pins, snapshots, category overrides, launch history, and widget positions are not backed up.</p>
